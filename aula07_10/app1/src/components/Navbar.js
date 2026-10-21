@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View, ScrollView, TextInput, Button, Image } from 'react-native';
 
-export default function Navbar() {
+export function Navbar() {
     return (
         <View style={styles.nav}>
         </View>
